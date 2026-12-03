@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: briefforge
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install .
+    startCommand: uvicorn briefforge.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: DB_PATH
+        value: /tmp/briefforge.db
+      - key: PLANNER_MODEL
+        value: gemini/gemini-3.5-flash-lite
+      - key: PLANNER_FALLBACK_MODEL
+        value: groq/openai/gpt-oss-120b
+      - key: WORKER_MODEL
+        value: groq/openai/gpt-oss-20b
+      - key: WORKER_FALLBACK_MODEL
+        value: gemini/gemini-3.5-flash-lite
+      - key: FALLBACK_MODEL
+        value: groq/openai/gpt-oss-120b
+      - key: LITELLM_LOCAL_MODEL_COST_MAP
+        value: "True"
+      - key: DEMO_MAX_BRIEFS_PER_IP_PER_DAY
+        value: "3"
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
