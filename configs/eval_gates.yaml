@@ -1,0 +1,7 @@
+gates:
+  min_citation_integrity: 1.0
+  min_schema_compliance: 0.99
+  min_groundedness: 0.90
+  min_goal_alignment_lift: 0.15
+  max_p95_latency_ms: 35000.0
+  max_mean_cost_usd: 0.04
