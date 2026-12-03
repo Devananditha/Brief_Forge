@@ -1,0 +1,272 @@
+[
+  {
+    "case_id": "sales_01",
+    "split": "sales_10",
+    "company_name": "Datadog",
+    "company_domain": "datadoghq.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling automated Kubernetes FinOps and cloud spend anomaly attribution for platform teams.",
+    "expected_focus_areas": ["cloud observability growth", "enterprise container adoption", "multi-cloud cost pressure", "engineering telemetry integration"]
+  },
+  {
+    "case_id": "sales_02",
+    "split": "sales_10",
+    "company_name": "Snowflake",
+    "company_domain": "snowflake.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling real-time streaming CDC ingestion connectors for enterprise data lakehouses.",
+    "expected_focus_areas": ["AI data cloud initiatives", "Iceberg open table support", "compute credit optimization", "enterprise data pipelines"]
+  },
+  {
+    "case_id": "sales_03",
+    "split": "sales_10",
+    "company_name": "CrowdStrike",
+    "company_domain": "crowdstrike.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling automated SOC workflow orchestration and alert deduplication for security operations.",
+    "expected_focus_areas": ["Falcon platform expansion", "SIEM consolidation", "SOC analyst alert fatigue", "enterprise incident response"]
+  },
+  {
+    "case_id": "sales_04",
+    "split": "sales_10",
+    "company_name": "ServiceNow",
+    "company_domain": "servicenow.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling enterprise knowledge graph indexing to improve internal IT service desk deflection.",
+    "expected_focus_areas": ["Now Assist generative AI", "ITSM enterprise workflows", "cross-system knowledge silos", "ticket resolution latency"]
+  },
+  {
+    "case_id": "sales_05",
+    "split": "sales_10",
+    "company_name": "Atlassian",
+    "company_domain": "atlassian.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling automated developer productivity analytics and DORA metrics dashboards.",
+    "expected_focus_areas": ["Jira and Confluence cloud migration", "engineering velocity tooling", "toolchain fragmentation", "enterprise governance"]
+  },
+  {
+    "case_id": "sales_06",
+    "split": "sales_10",
+    "company_name": "Linear",
+    "company_domain": "linear.app",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling SOC2 and enterprise audit trail automation for fast-growing B2B SaaS teams.",
+    "expected_focus_areas": ["product engineering adoption", "upmarket enterprise expansion", "compliance readiness", "workflow automation"]
+  },
+  {
+    "case_id": "sales_07",
+    "split": "sales_10",
+    "company_name": "Retool",
+    "company_domain": "retool.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling fine-grained SQL/API role-based access governance for internal developer tools.",
+    "expected_focus_areas": ["internal app builder platform", "enterprise security controls", "data source governance", "AI workflow features"]
+  },
+  {
+    "case_id": "sales_08",
+    "split": "sales_10",
+    "company_name": "PostHog",
+    "company_domain": "posthog.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling managed ClickHouse cluster autoscaling and cold-tier storage compression.",
+    "expected_focus_areas": ["open-source product analytics", "high-volume event ingestion", "storage cost scaling", "developer self-serve growth"]
+  },
+  {
+    "case_id": "sales_09",
+    "split": "sales_10",
+    "company_name": "Vanta",
+    "company_domain": "vanta.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling continuous cloud posture evidence collectors for multi-cloud compliance.",
+    "expected_focus_areas": ["automated trust management", "enterprise compliance expansion", "cloud integration coverage", "manual audit bottlenecks"]
+  },
+  {
+    "case_id": "sales_10",
+    "split": "sales_10",
+    "company_name": "dbt Labs",
+    "company_domain": "getdbt.com",
+    "goal_mode": "SALES_PITCH",
+    "user_context": "Selling automated SQL query cost profiling and warehouse lineage impact checks.",
+    "expected_focus_areas": ["dbt Cloud semantic layer", "analytics engineering adoption", "warehouse spend governance", "CI/CD data testing"]
+  },
+  {
+    "case_id": "consult_01",
+    "split": "consult_10",
+    "company_name": "JPMorgan Chase",
+    "company_domain": "jpmorganchase.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing a legacy core banking mainframe-to-cloud microservice modernization roadmap.",
+    "expected_focus_areas": ["cloud modernization spend", "payments platform scale", "regulatory resilience", "legacy architecture debt"]
+  },
+  {
+    "case_id": "consult_02",
+    "split": "consult_10",
+    "company_name": "Stripe",
+    "company_domain": "stripe.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing an enterprise global tax, billing reconciliation, and ledger audit advisory.",
+    "expected_focus_areas": ["global payment infrastructure", "billing and revenue products", "multi-currency reconciliation", "enterprise compliance"]
+  },
+  {
+    "case_id": "consult_03",
+    "split": "consult_10",
+    "company_name": "Capital One",
+    "company_domain": "capitalone.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing real-time fraud feature store governance and ML model monitoring consulting.",
+    "expected_focus_areas": ["cloud-native banking stack", "real-time fraud detection", "ML model risk governance", "data streaming latency"]
+  },
+  {
+    "case_id": "consult_04",
+    "split": "consult_10",
+    "company_name": "T-Mobile",
+    "company_domain": "t-mobile.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing a 5G network telemetry observability and churn prediction data architecture review.",
+    "expected_focus_areas": ["5G network operations", "customer care modernization", "BSS/OSS system integration", "subscriber retention"]
+  },
+  {
+    "case_id": "consult_05",
+    "split": "consult_10",
+    "company_name": "Vodafone",
+    "company_domain": "vodafone.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing cross-market telco API standardization and cloud cost optimization advisory.",
+    "expected_focus_areas": ["European telco transformation", "Open Gateway APIs", "multi-country IT silos", "network automation"]
+  },
+  {
+    "case_id": "consult_06",
+    "split": "consult_10",
+    "company_name": "Shopify",
+    "company_domain": "shopify.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing high-volume checkout edge caching and B2B wholesale fulfillment architecture consulting.",
+    "expected_focus_areas": ["enterprise B2B commerce", "global checkout scalability", "merchant AI tooling", "supply chain integrations"]
+  },
+  {
+    "case_id": "consult_07",
+    "split": "consult_10",
+    "company_name": "Target",
+    "company_domain": "target.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing store-level inventory replenishment forecasting and omnichannel fulfillment optimization.",
+    "expected_focus_areas": ["same-day fulfillment", "sortation center logistics", "inventory accuracy", "supply chain modernization"]
+  },
+  {
+    "case_id": "consult_08",
+    "split": "consult_10",
+    "company_name": "Maersk",
+    "company_domain": "maersk.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing ocean-to-inland EDI/API freight visibility and exception routing transformation.",
+    "expected_focus_areas": ["integrated container logistics", "port disruption resilience", "legacy freight data silos", "real-time shipment tracking"]
+  },
+  {
+    "case_id": "consult_09",
+    "split": "consult_10",
+    "company_name": "FedEx",
+    "company_domain": "fedex.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing network consolidation analytics and automated parcel hub routing optimization.",
+    "expected_focus_areas": ["Network 2.0 consolidation", "express and ground integration", "hub sorting efficiency", "operating margin pressure"]
+  },
+  {
+    "case_id": "consult_10",
+    "split": "consult_10",
+    "company_name": "Instacart",
+    "company_domain": "instacart.com",
+    "goal_mode": "CONSULTING_PROPOSAL",
+    "user_context": "Proposing retail media attribution pipelines and grocer catalog real-time sync consulting.",
+    "expected_focus_areas": ["grocery marketplace technology", "retail media ads growth", "real-time catalog inventory", "fulfillment unit economics"]
+  },
+  {
+    "case_id": "interview_01",
+    "split": "interview_10",
+    "company_name": "Anthropic",
+    "company_domain": "anthropic.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Staff Inference & Distributed Systems Engineer interview focused on low-latency LLM serving.",
+    "expected_focus_areas": ["Claude model releases", "inference scaling challenges", "enterprise API reliability", "AI safety engineering"]
+  },
+  {
+    "case_id": "interview_02",
+    "split": "interview_10",
+    "company_name": "Vercel",
+    "company_domain": "vercel.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Distributed Backend Engineer interview focusing on edge compute and build caching.",
+    "expected_focus_areas": ["Next.js and AI SDK", "edge network infrastructure", "build pipeline latency", "enterprise deployment security"]
+  },
+  {
+    "case_id": "interview_03",
+    "split": "interview_10",
+    "company_name": "Cloudflare",
+    "company_domain": "cloudflare.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Systems Engineer interview for Workers AI and globally distributed serverless storage.",
+    "expected_focus_areas": ["Workers edge runtime", "Workers AI inference", "global DDoS and Zero Trust", "distributed state consistency"]
+  },
+  {
+    "case_id": "interview_04",
+    "split": "interview_10",
+    "company_name": "Databricks",
+    "company_domain": "databricks.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior AI Platform Engineer interview on Mosaic AI agent evaluation and Lakehouse governance.",
+    "expected_focus_areas": ["Data Intelligence Platform", "Unity Catalog governance", "Mosaic AI agent tooling", "Spark query optimization"]
+  },
+  {
+    "case_id": "interview_05",
+    "split": "interview_10",
+    "company_name": "Scale AI",
+    "company_domain": "scale.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Backend & Evaluation Platform Engineer interview focused on LLM red-teaming pipelines.",
+    "expected_focus_areas": ["enterprise AI data foundry", "model evaluation benchmarks", "RLHF workflow quality", "public sector AI contracts"]
+  },
+  {
+    "case_id": "interview_06",
+    "split": "interview_10",
+    "company_name": "Supabase",
+    "company_domain": "supabase.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Database Infrastructure Engineer interview working on Postgres connection pooling and pgvector.",
+    "expected_focus_areas": ["managed Postgres platform", "pgvector AI workloads", "multi-tenant isolation", "branching developer workflow"]
+  },
+  {
+    "case_id": "interview_07",
+    "split": "interview_10",
+    "company_name": "Figma",
+    "company_domain": "figma.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Staff Infrastructure Engineer interview on real-time CRDT multiplayer sync and AI design tooling.",
+    "expected_focus_areas": ["multiplayer collaboration engine", "Figma AI features", "Dev Mode workflows", "browser WebAssembly performance"]
+  },
+  {
+    "case_id": "interview_08",
+    "split": "interview_10",
+    "company_name": "Notion",
+    "company_domain": "notion.so",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Applied AI Backend Engineer interview on workspace RAG retrieval and enterprise permissions.",
+    "expected_focus_areas": ["Notion AI Q&A search", "permission-aware RAG", "block data model scale", "enterprise workspace latency"]
+  },
+  {
+    "case_id": "interview_09",
+    "split": "interview_10",
+    "company_name": "LangChain",
+    "company_domain": "langchain.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Agent Runtime Engineer interview focused on LangGraph persistence and LangSmith evals.",
+    "expected_focus_areas": ["LangGraph stateful agents", "LangSmith tracing and evals", "production agent reliability", "enterprise deployment"]
+  },
+  {
+    "case_id": "interview_10",
+    "split": "interview_10",
+    "company_name": "Cohere",
+    "company_domain": "cohere.com",
+    "goal_mode": "INTERVIEW_PREP",
+    "user_context": "Senior Applied ML & Retrieval Engineer interview focused on enterprise RAG and reranking.",
+    "expected_focus_areas": ["Command and Embed models", "enterprise private deployment", "multilingual RAG accuracy", "inference cost efficiency"]
+  }
+]
