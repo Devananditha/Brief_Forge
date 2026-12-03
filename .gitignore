@@ -1,0 +1,26 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Local SQLite & WAL artifacts
+*.db
+*.db-wal
+*.db-shm
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & IDE scratch folders
+.DS_Store
+.vscode/
+.idea/
+.gemini/
